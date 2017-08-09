@@ -14,7 +14,7 @@ Probably
 Not yet decided
 
 **How can I contribute?**
-The paper is here: http://tinyurl.com/OSM-S4-Paper1. If you edit, please do so in a way that makes it clear that there has been an edit, as described here: mattodd/OSM_To_Do_List/#532
+The paper is here: http://tinyurl.com/OSM-S4-Paper1. If you edit, please do so in a way that makes it clear that there has been an edit, as described here: OpenSourceMalaria/OSM_To_Do_List#532
 All the files associated with the paper are also public domain, and are contained in the repo you're looking at - click on the "code" tab above. You should be able to download a file, modify it and then upload the modified version. Don't keep files on your local machine for long - upload everything you do.
 
 **Do I need to install the desktop version of Github to contribute?**
