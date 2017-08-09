@@ -20,3 +20,9 @@ All the files associated with the paper are also public domain, and are containe
 **Do I need to install the desktop version of Github to contribute?**
 Only if you're going to be doing a lot of contributions. If you want to tweak the paper and modify a few files, you shouldn't need to.
 
+**Installing the GitHub desktop client**
+Download the client from here https://desktop.github.com
+Once installed go to the GitHub page https://github.com/OpenSourceMalaria/OSMSeries4Paper1
+Click on the green "Clone or Download" button and select "Open in Desktop"
+
+/Users/Chris/Images/PNG Images/github.png
