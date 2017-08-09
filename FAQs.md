@@ -25,4 +25,4 @@ Download the client from here https://desktop.github.com
 Once installed go to the GitHub page https://github.com/OpenSourceMalaria/OSMSeries4Paper1
 Click on the green "Clone or Download" button and select "Open in Desktop"
 
-/Users/Chris/Images/PNG Images/github.png
+
